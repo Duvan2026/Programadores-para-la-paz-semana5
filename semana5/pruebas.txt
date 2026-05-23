@@ -1,0 +1,11 @@
+ http://localhost:3000
+
+servidor de Duvan activo
+
+http://localhost:3000/saludo
+
+hola comunidad
+
+http://localhost:3000/mensaje/juan
+
+Hola juan
